@@ -11,7 +11,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:hidden;overflow-x:clip}
 body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--pearl);line-height:1.65;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
@@ -506,4 +506,14 @@ select:focus,.sheet input:focus{border-color:var(--mag)}
   .res-rail{padding-inline:20px}
   .mitem button{padding:9px 16px}
   .concern{padding:11px 16px}
+}
+
+/* ---------- image fit on phones ---------- */
+.tile img[src*="anniversary"]{object-position:50% 12%}
+@media (max-width:760px){
+  .match-img{aspect-ratio:4/5;max-width:340px;width:100%;margin-inline:auto}
+  .wide-photo img{aspect-ratio:4/3;height:auto;object-position:50% 40%}
+  .shelf-grid img{max-width:320px;margin-inline:auto}
+  .a-main img{object-position:45% 50%}
+  .doc-main img{object-position:50% 15%}
 }
