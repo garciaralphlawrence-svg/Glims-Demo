@@ -466,3 +466,44 @@ select:focus,.sheet input:focus{border-color:var(--mag)}
   .reveal{opacity:1;transform:none;filter:none}
   .split .w>span{transform:none}
 }
+
+/* ---------- review dots: bigger tap area (all sizes) ---------- */
+.dots{gap:2px}
+.dots button{width:30px;height:30px;background:none;position:relative}
+.dots button::after{content:'';position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:9px;background:var(--rose);transform:translate(-50%,-50%);transition:width .4s var(--ease),background .4s}
+.dots button.on{width:40px;background:none}
+.dots button.on::after{width:28px;background:var(--grad)}
+
+/* ---------- phone polish ---------- */
+@media (max-width:760px){
+  .float-book{display:block;left:14px;bottom:16px;padding:12px 18px;border-radius:999px}
+  .float-book small{display:none}
+  .chat-fab{width:56px;height:56px;right:14px;bottom:14px}
+  .tcard .tg,.ncard .badge{font-size:.76rem}
+  .tcard button,.ncard button,.branch .bk{padding:10px 0;min-height:40px}
+  .branch .meta a{display:inline-block;padding:8px 0}
+  .branch .meta{align-items:center}
+  .foot nav a,.foot-contact a{display:inline-block;padding:8px 0}
+  .bopt{flex-direction:column;align-items:flex-start;gap:6px}
+  .bopt>small{text-align:left}
+  .bopt>small br{display:none}
+  .bsteps li{font-size:.7rem}
+  .send-row{display:grid;grid-template-columns:1fr 1fr}
+  .send-row .btn{justify-content:center}
+  .send-row .btn:first-child{grid-column:span 2}
+  .tiles{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:240px}
+  .tile.t1,.tile.t3{grid-column:auto;grid-row:auto}
+  .tile.t3{grid-row:span 2}
+  .tile.t3 img{object-position:50% 30%}
+  .nail-stack{height:350px}
+  .nail-stack img{width:70%;left:15%;top:0}
+  .nail-stack img.p1{transform:translateX(20%) rotate(6deg) scale(.88)}
+  .nail-stack img.p2{transform:translateX(-20%) rotate(-6deg) scale(.88)}
+  .nail-stack img.p3{transform:translateX(30%) rotate(10deg) scale(.76)}
+  .nail-stack img.p4{transform:translateX(-30%) rotate(-10deg) scale(.76)}
+  .g-rate{flex-wrap:wrap;justify-content:center;border-radius:18px;max-width:320px}
+  .hero-meta{padding-right:60px}
+  .res-rail{padding-inline:20px}
+  .mitem button{padding:9px 16px}
+  .concern{padding:11px 16px}
+}
